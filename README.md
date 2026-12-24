@@ -9,7 +9,7 @@ The immediate focus is on mastering the foundational elements of robotics. The c
 ## 🤖 Future Vision: Autonomous Vision
 The ultimate aspiration for this platform is to evolve into an autonomous waste collection system (a robotic trash picker). To achieve this, the next phase requires integrating advanced features such as a camera, computer vision libraries, and AI software to enable self-locating, object recognition, and targeted movement.
 
-![CirKit Diagram](docs-mecanum/images/critkit_diagram.png)
+![CirKit Diagram](docs-mecanum/images/crikit_diagram.png)
 
 ## ⚙️ System Description
 The robot's function relies on the interaction between the microcontroller, the control inputs, and the motive hardware.
