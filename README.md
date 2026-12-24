@@ -3,6 +3,10 @@
 ## Project Overview
 This project constructs an omni-directional, RC-controlled robot prototype, built around an Elegoo UNO R3 microcontroller and a chassis that I designed and 3D printed.
 
+<p align="center">
+<img src="docs-mecanum/images/mecanum_cover.png" alt="Mecanum bot" width="500">
+</p>
+
 ## 🚀 Current Objectives (Proof of Concept)
 The immediate focus is on mastering the foundational elements of robotics. The core objective is to build a highly reliable proof-of-concept capable of precise manual operation. This phase concentrates on validating the mechanical integrity, the power flow (Buck Converter and Li-po system), and achieving robust, responsive RC control.
 
