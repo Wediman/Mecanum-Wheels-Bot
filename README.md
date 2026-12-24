@@ -23,7 +23,7 @@ The Uno R3 sends control signals to the **L298N Motor Drivers**. These drivers m
 **3. Power Flow:**
 Power is supplied by the **Li-po battery**. A **buck converter** steps down the voltage to a stable 5V, which provides reliable power to the Uno R3 and other logic components. The **3D Printed Chassis** ensures structural integrity.
 
-![Motor Wiring Diagram](docs-mecanum/images/mecanum_wiringpng)
+![Motor Wiring Diagram](docs-mecanum/images/mecanum_wiring.png)
 *Figure 2: Schematic showing the connectivity of the Uno R3, L298N drivers, and the 12V power supply. This illustrates the current RC control circuit.*
 
 ## ⚙️ Hardware (Bill of Materials - BOM)
