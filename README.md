@@ -3,6 +3,8 @@
 ## Introduction
 This robot is equipped with four Mecanum wheels, can move in any direction. Using Elegoo UNO R3 and a 3D printed chassis.
 
+![Mecanum cover photo](docs-mecanum/images/mecanum_cover.png)
+
 ## Hardware
 | Qty | Item |
 |-----|-------|
@@ -17,3 +19,8 @@ This robot is equipped with four Mecanum wheels, can move in any direction. Usin
 | 4 | 3D Printed Mecanum wheels |
 
 ## Wiring Diagram
+
+![cirkit Diagram](docs-mecanum/images/crikit_diagram.png)
+
+![Wiring diagram](docs-mecanum/images/mecanum_wiring.png)
+
